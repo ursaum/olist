@@ -31,11 +31,16 @@ import urllib.parse
 import urllib.request
 from datetime import date, datetime, timedelta, timezone
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from sku_catalog import classify_title
+
 API = "https://api.tiny.com.br/api2/"
 PAUSE = 2.2                 # segundos entre requisições (limite da API: ~30 por minuto)
 COLUMNS = ["day", "order_name", "shipping_region", "shipping_city", "billing_region", "billing_city",
            "sales_channel", "product_type", "product_title", "net_items_sold", "gross_sales",
            "discounts", "returns", "net_sales", "shipping_charges", "neighborhood"]
+ATTR_COLUMNS = ["sku", "attr_source", "leather", "toe", "model"]   # SKU e atributos do item
+COLUMNS = COLUMNS + ATTR_COLUMNS
 CANCELLED = {"cancelado"}
 
 
@@ -110,7 +115,30 @@ def wanted(channel, filters):
     return any(x in f for x in filters) if f else ("manual" in filters)
 
 
-def order_rows(order, channel):
+CATALOG_PATH = "data/shopify/sku-catalog.json"
+
+
+def load_catalog(path):
+    """SKU -> atributos da Shopify (scripts/sku_catalog.py). Ausente ou vazio: {}."""
+    if not path or not os.path.exists(path):
+        return {}
+    return json.load(open(path, encoding="utf-8")).get("skus", {})
+
+
+def item_attributes(sku, title, catalog):
+    """Tipo de produto e atributos de um item. Pelo SKU quando o catálogo o conhece; senão pelo
+    título. attr_source diz de onde veio: "sku", "titulo" ou "" (sem informação)."""
+    hit = catalog.get(sku) if sku else None
+    if hit and (hit.get("tipo") or hit.get("couro") or hit.get("bico")):
+        return hit.get("tipo") or "", {"source": "sku", "couro": hit.get("couro"),
+                                      "bico": hit.get("bico"), "modelo": hit.get("modelo")}
+    by_title = classify_title(title)
+    if by_title["tipo"] or by_title["couro"]:
+        return "", {"source": "titulo", "couro": by_title["couro"], "bico": None, "modelo": None}
+    return "", {"source": "", "couro": None, "bico": None, "modelo": None}
+
+
+def order_rows(order, channel, catalog):
     """Converte o retorno de pedido.obter nas linhas do dashboard."""
     day = datetime.strptime(order["data_pedido"], "%d/%m/%Y").date().isoformat()
     oid = opaque_id(order.get("numero") or order["id"])
@@ -131,21 +159,24 @@ def order_rows(order, channel):
     for it in items:
         qty = money(it.get("quantidade"))
         gross = round(qty * money(it.get("valor_unitario")), 2)
-        lines.append((it.get("descricao") or "", qty, gross))
-    total = sum(g for _, _, g in lines) or money(order.get("total_produtos"))
+        sku = str(it.get("codigo") or "").strip()
+        lines.append((it.get("descricao") or "", qty, gross, sku))
+    total = sum(g for _, _, g, _ in lines) or money(order.get("total_produtos"))
     desc_raw = str(order.get("valor_desconto") or "").strip()
     discount = round(total * money(desc_raw[:-1]) / 100, 2) if desc_raw.endswith("%") else money(desc_raw)
 
     rows, alloc = [], 0.0
-    for i, (title, qty, gross) in enumerate(lines):
+    for i, (title, qty, gross, sku) in enumerate(lines):
         share = round(discount - alloc, 2) if i == len(lines) - 1 else (round(discount * gross / total, 2) if total else 0.0)
         alloc += share
         ret = round(gross - share, 2) if cancelled else 0.0
         net = round(gross - share - ret, 2)
         items_sold = 0 if cancelled else int(qty) if qty == int(qty) else qty
-        rows.append(common + ["", title, items_sold, gross, -share if share else 0, -ret if ret else 0, net, 0, hood])
+        ptype, attrs = item_attributes(sku, title, catalog)
+        rows.append(common + [ptype, title, items_sold, gross, -share if share else 0, -ret if ret else 0, net, 0, hood]
+                    + [sku, attrs["source"], attrs["couro"] or "", attrs["bico"] or "", attrs["modelo"] or ""])
     shipping = 0.0 if cancelled else money(order.get("valor_frete"))
-    rows.append(common + ["", "", 0, 0, 0, 0, 0, round(shipping, 2), hood])
+    rows.append(common + ["", "", 0, 0, 0, 0, 0, round(shipping, 2), hood] + ["", "", "", "", ""])
     return rows
 
 
@@ -154,6 +185,7 @@ def main():
     ap.add_argument("--since", default=None, help="data inicial AAAA-MM-DD (padrão: 60 dias atrás)")
     ap.add_argument("--until", default=None, help="data final AAAA-MM-DD (padrão: hoje)")
     ap.add_argument("--out", default="data/olist/orders.json")
+    ap.add_argument("--catalog", default=CATALOG_PATH, help="cadastro de SKUs da Shopify")
     args = ap.parse_args()
     token = os.environ.get("OLIST_TINY_TOKEN")
     if not token:
@@ -163,6 +195,7 @@ def main():
     until = date.fromisoformat(args.until) if args.until else date.today()
 
     summary = list_orders(token, since, until)
+    catalog = load_catalog(args.catalog)
     fetched, skipped, channels = [], 0, {}
     for s in summary:
         detail = call(token, "pedido.obter.php", id=s["id"]).get("pedido")
@@ -173,12 +206,12 @@ def main():
         if not wanted(ch, filters):
             skipped += 1
             continue
-        fetched.extend(order_rows(detail, ch or "Olist"))
+        fetched.extend(order_rows(detail, ch or "Olist", catalog))
 
     existing = []
     if os.path.exists(args.out):
         existing = json.load(open(args.out, encoding="utf-8")).get("rows", [])
-        existing = [r + [""] * (len(COLUMNS) - len(r)) for r in existing]   # linhas antigas sem bairro
+        existing = [r + [""] * (len(COLUMNS) - len(r)) for r in existing]   # linhas antigas sem bairro ou SKU
     new_ids = {r[1] for r in fetched}
     rows = [r for r in existing if r[1] not in new_ids] + fetched
     rows.sort(key=lambda r: (r[0], r[1]))

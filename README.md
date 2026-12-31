@@ -183,6 +183,8 @@ dashboard/meta.js           dados da aba Meta Ads (gerado no deploy, não versio
 data/ga/analytics.json      métricas diárias do site vindas do Google Analytics (gravado pelo workflow)
 dashboard/ga.js             dados da aba Google Analytics (gerado no deploy, não versionado)
 scripts/fetch_olist.py      busca no Olist Tiny os pedidos de marketplace e acumula em data/olist/orders.json
+scripts/sku_catalog.py      monta data/shopify/sku-catalog.json (SKU -> tipo, couro, bico e modelo) a partir dos produtos da Shopify
+data/shopify/sku-catalog.json cadastro de SKUs gravado pelo workflow (sem dados de cliente)
 scripts/fetch_meta.py       busca na Marketing API do Meta as métricas das campanhas e acumula em data/meta/insights.json
 scripts/build_meta.py       gera dashboard/meta.js a partir de data/meta/insights.json
 scripts/fetch_ga.py         busca na Google Analytics Data API as métricas do site e acumula em data/ga/analytics.json

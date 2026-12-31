@@ -53,6 +53,18 @@ jobs:
           fi
           python3 scripts/fetch_shopify.py --out data/shopify/api-orders.json
 
+      - name: Atualizar cadastro de SKUs da Shopify
+        if: github.event_name != 'push'
+        env:
+          SHOPIFY_STORE_DOMAIN: ${{ secrets.SHOPIFY_STORE_DOMAIN }}
+          SHOPIFY_ADMIN_TOKEN: ${{ secrets.SHOPIFY_ADMIN_TOKEN }}
+        run: |
+          if [ -z "$SHOPIFY_ADMIN_TOKEN" ] || [ -z "$SHOPIFY_STORE_DOMAIN" ]; then
+            echo "Sem token da Shopify: o Olist será classificado só pelo título."
+            exit 0
+          fi
+          python3 scripts/sku_catalog.py --fetch
+
       - name: Buscar pedidos do Mercado Livre no Olist Tiny
         if: github.event_name != 'push'
         env:
@@ -107,7 +119,7 @@ jobs:
 
       - name: Salvar pedidos acumulados no repositório
         run: |
-          for f in data/shopify/api-orders.json data/olist/orders.json data/meta/insights.json data/ga/analytics.json; do
+          for f in data/shopify/api-orders.json data/shopify/sku-catalog.json data/olist/orders.json data/meta/insights.json data/ga/analytics.json; do
             [ -e "$f" ] && git add "$f"
           done
           if git diff --cached --quiet; then
