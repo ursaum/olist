@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-31T14:04:52.124595+00:00",
- "products": 2000,
+ "generated_at": "2026-12-31T14:24:22.885047+00:00",
+ "products": 2023,
  "skus": {
   "063150": {
    "bico": "Quadrado",
@@ -9487,6 +9487,27 @@
    "produto": "Botina Strut Masculina em Couro de Avestruz Cheio Tabaco Bico Redondo",
    "tipo": "Botina"
   },
+  "49819": {
+   "bico": null,
+   "couro": null,
+   "modelo": null,
+   "produto": "BOTINA OPANANKEN 18401 ECONOMICO",
+   "tipo": "BOTINA"
+  },
+  "49820": {
+   "bico": null,
+   "couro": null,
+   "modelo": null,
+   "produto": "BOTINA OPANANKEN 18401 ECONOMICO",
+   "tipo": "BOTINA"
+  },
+  "49866": {
+   "bico": null,
+   "couro": null,
+   "modelo": null,
+   "produto": "Botina Feminina em Couro de Avestruz Opananken",
+   "tipo": "BOTINA"
+  },
   "49867": {
    "bico": "Redondo",
    "couro": "Avestruz Cheio",
@@ -9536,6 +9557,62 @@
    "produto": "Botina Feminina em Couro de Avestruz Cheio Tabaco",
    "tipo": "Botina"
   },
+  "49874": {
+   "bico": null,
+   "couro": null,
+   "modelo": null,
+   "produto": "Botina Feminina em Couro de Avestruz Opananken",
+   "tipo": "BOTINA"
+  },
+  "49875": {
+   "bico": null,
+   "couro": null,
+   "modelo": null,
+   "produto": "Botina Feminina em Couro de Avestruz Opananken",
+   "tipo": "BOTINA"
+  },
+  "49876": {
+   "bico": null,
+   "couro": null,
+   "modelo": null,
+   "produto": "Botina Feminina em Couro de Avestruz Opananken",
+   "tipo": "BOTINA"
+  },
+  "49877": {
+   "bico": null,
+   "couro": null,
+   "modelo": null,
+   "produto": "Botina Feminina em Couro de Avestruz Opananken",
+   "tipo": "BOTINA"
+  },
+  "49878": {
+   "bico": null,
+   "couro": null,
+   "modelo": null,
+   "produto": "Botina Feminina em Couro de Avestruz Opananken",
+   "tipo": "BOTINA"
+  },
+  "49879": {
+   "bico": null,
+   "couro": null,
+   "modelo": null,
+   "produto": "Botina Feminina em Couro de Avestruz Opananken",
+   "tipo": "BOTINA"
+  },
+  "49880": {
+   "bico": null,
+   "couro": null,
+   "modelo": null,
+   "produto": "Botina Feminina em Couro de Avestruz Opananken",
+   "tipo": "BOTINA"
+  },
+  "49881": {
+   "bico": null,
+   "couro": null,
+   "modelo": null,
+   "produto": "Botina Feminina em Couro de Avestruz Opananken",
+   "tipo": "BOTINA"
+  },
   "49882": {
    "bico": "Redondo",
    "couro": "Avestruz Cheio",
@@ -9584,6 +9661,48 @@
    "modelo": null,
    "produto": "Botina Strut Feminina Avestruz Cheio Chestnut",
    "tipo": "Botina"
+  },
+  "49890": {
+   "bico": null,
+   "couro": null,
+   "modelo": null,
+   "produto": "Botina Feminina em Couro de Avestruz Opananken",
+   "tipo": "BOTINA"
+  },
+  "49891": {
+   "bico": null,
+   "couro": null,
+   "modelo": null,
+   "produto": "Botina Feminina em Couro de Avestruz Opananken",
+   "tipo": "BOTINA"
+  },
+  "49892": {
+   "bico": null,
+   "couro": null,
+   "modelo": null,
+   "produto": "Botina Feminina em Couro de Avestruz Opananken",
+   "tipo": "BOTINA"
+  },
+  "49893": {
+   "bico": null,
+   "couro": null,
+   "modelo": null,
+   "produto": "Botina Feminina em Couro de Avestruz Opananken",
+   "tipo": "BOTINA"
+  },
+  "49894": {
+   "bico": null,
+   "couro": null,
+   "modelo": null,
+   "produto": "Botina Feminina em Couro de Avestruz Opananken",
+   "tipo": "BOTINA"
+  },
+  "49895": {
+   "bico": null,
+   "couro": null,
+   "modelo": null,
+   "produto": "Botina Feminina em Couro de Avestruz Opananken",
+   "tipo": "BOTINA"
   },
   "49911": {
    "bico": null,
@@ -21415,6 +21534,13 @@
    "produto": "Bota Feminina Goyazes Cano Baixo em Couro de Avestruz Tabaco",
    "tipo": "Bota"
   },
+  "59133": {
+   "bico": null,
+   "couro": null,
+   "modelo": null,
+   "produto": "Botina Feminina em Couro de Avestruz Opananken",
+   "tipo": "BOTINA"
+  },
   "59134": {
    "bico": "Redondo",
    "couro": "Avestruz Cheio",
@@ -21463,6 +21589,55 @@
    "modelo": null,
    "produto": "Botina Feminina em Couro de Avestruz Cheio Whisky",
    "tipo": "Botina"
+  },
+  "59141": {
+   "bico": null,
+   "couro": null,
+   "modelo": null,
+   "produto": "Botina Feminina em Couro de Avestruz Opananken",
+   "tipo": "BOTINA"
+  },
+  "59142": {
+   "bico": null,
+   "couro": null,
+   "modelo": null,
+   "produto": "Botina Feminina em Couro de Avestruz Opananken",
+   "tipo": "BOTINA"
+  },
+  "59143": {
+   "bico": null,
+   "couro": null,
+   "modelo": null,
+   "produto": "Botina Feminina em Couro de Avestruz Opananken",
+   "tipo": "BOTINA"
+  },
+  "59144": {
+   "bico": null,
+   "couro": null,
+   "modelo": null,
+   "produto": "Botina Feminina em Couro de Avestruz Opananken",
+   "tipo": "BOTINA"
+  },
+  "59145": {
+   "bico": null,
+   "couro": null,
+   "modelo": null,
+   "produto": "Botina Feminina em Couro de Avestruz Opananken",
+   "tipo": "BOTINA"
+  },
+  "59146": {
+   "bico": null,
+   "couro": null,
+   "modelo": null,
+   "produto": "Botina Feminina em Couro de Avestruz Opananken",
+   "tipo": "BOTINA"
+  },
+  "59147": {
+   "bico": null,
+   "couro": null,
+   "modelo": null,
+   "produto": "Botina Feminina em Couro de Avestruz Opananken",
+   "tipo": "BOTINA"
   },
   "59183": {
    "bico": "Redondo",
@@ -24061,6 +24236,34 @@
    "produto": "Bota Feminina Strut Couro de Avestruz Cheio Tabaco",
    "tipo": "Bota"
   },
+  "60967": {
+   "bico": null,
+   "couro": null,
+   "modelo": null,
+   "produto": "BOTINA OPANANKEN 18401 ECONOMICO",
+   "tipo": "BOTINA"
+  },
+  "60968": {
+   "bico": null,
+   "couro": null,
+   "modelo": null,
+   "produto": "BOTINA OPANANKEN 18401 ECONOMICO",
+   "tipo": "BOTINA"
+  },
+  "60969": {
+   "bico": null,
+   "couro": null,
+   "modelo": null,
+   "produto": "BOTINA OPANANKEN 18401 ECONOMICO",
+   "tipo": "BOTINA"
+  },
+  "60970": {
+   "bico": null,
+   "couro": null,
+   "modelo": null,
+   "produto": "BOTINA OPANANKEN 18401 ECONOMICO",
+   "tipo": "BOTINA"
+  },
   "60972": {
    "bico": "Redondo",
    "couro": "Avestruz Cheio",
@@ -24109,6 +24312,20 @@
    "modelo": null,
    "produto": "Botina Strut Masculina em Couro de Avestruz Cheio Whisky",
    "tipo": "Botina"
+  },
+  "60980": {
+   "bico": null,
+   "couro": null,
+   "modelo": null,
+   "produto": "BOTINA OPANANKEN 18401 ECONOMICO",
+   "tipo": "BOTINA"
+  },
+  "60981": {
+   "bico": null,
+   "couro": null,
+   "modelo": null,
+   "produto": "BOTINA OPANANKEN 18401 ECONOMICO",
+   "tipo": "BOTINA"
   },
   "60982": {
    "bico": null,
@@ -31123,6 +31340,13 @@
    "modelo": null,
    "produto": "Tênis Feminino Strut em Pelica de Carneiro Tangerina",
    "tipo": "Tênis"
+  },
+  "63218": {
+   "bico": null,
+   "couro": null,
+   "modelo": null,
+   "produto": "BOTA STRUT BOTA 703",
+   "tipo": "BOTA"
   },
   "63219": {
    "bico": "Redondo",
@@ -61637,6 +61861,76 @@
    "produto": "MASC BOTA ST012 NEW CHEIA",
    "tipo": "BOTA"
   },
+  "74654": {
+   "bico": "Cutter Toe",
+   "couro": "Avestruz Cheio",
+   "modelo": "ST031",
+   "produto": "Bota Masculina Chihuahua Strut em Couro de Avestruz Cheio Tabaco",
+   "tipo": "Bota"
+  },
+  "74655": {
+   "bico": "Cutter Toe",
+   "couro": "Avestruz Cheio",
+   "modelo": "ST031",
+   "produto": "Bota Masculina Chihuahua Strut em Couro de Avestruz Cheio Tabaco",
+   "tipo": "Bota"
+  },
+  "74656": {
+   "bico": "Cutter Toe",
+   "couro": "Avestruz Cheio",
+   "modelo": "ST031",
+   "produto": "Bota Masculina Chihuahua Strut em Couro de Avestruz Cheio Tabaco",
+   "tipo": "Bota"
+  },
+  "74657": {
+   "bico": "Cutter Toe",
+   "couro": "Avestruz Cheio",
+   "modelo": "ST031",
+   "produto": "Bota Masculina Chihuahua Strut em Couro de Avestruz Cheio Tabaco",
+   "tipo": "Bota"
+  },
+  "74658": {
+   "bico": "Cutter Toe",
+   "couro": "Avestruz Cheio",
+   "modelo": "ST031",
+   "produto": "Bota Masculina Chihuahua Strut em Couro de Avestruz Cheio Tabaco",
+   "tipo": "Bota"
+  },
+  "74659": {
+   "bico": "Cutter Toe",
+   "couro": "Avestruz Cheio",
+   "modelo": "ST031",
+   "produto": "Bota Masculina Chihuahua Strut em Couro de Avestruz Cheio Tabaco",
+   "tipo": "Bota"
+  },
+  "74660": {
+   "bico": "Cutter Toe",
+   "couro": "Avestruz Cheio",
+   "modelo": "ST031",
+   "produto": "Bota Masculina Chihuahua Strut em Couro de Avestruz Cheio Tabaco",
+   "tipo": "Bota"
+  },
+  "74661": {
+   "bico": "Cutter Toe",
+   "couro": "Avestruz Cheio",
+   "modelo": "ST031",
+   "produto": "Bota Masculina Chihuahua Strut em Couro de Avestruz Cheio Tabaco",
+   "tipo": "Bota"
+  },
+  "74662": {
+   "bico": "Cutter Toe",
+   "couro": "Avestruz Cheio",
+   "modelo": "ST031",
+   "produto": "Bota Masculina Chihuahua Strut em Couro de Avestruz Cheio Tabaco",
+   "tipo": "Bota"
+  },
+  "74663": {
+   "bico": "Cutter Toe",
+   "couro": "Avestruz Cheio",
+   "modelo": "ST031",
+   "produto": "Bota Masculina Chihuahua Strut em Couro de Avestruz Cheio Tabaco",
+   "tipo": "Bota"
+  },
   "74667": {
    "bico": null,
    "couro": "Avestruz Cheio",
@@ -64948,12 +65242,40 @@
    "produto": "COLECAO PIRARUCU BOLSA CANOOA",
    "tipo": "BOLSAS"
   },
+  "75324": {
+   "bico": null,
+   "couro": null,
+   "modelo": null,
+   "produto": "FEMININO BOLSA COLECAO PIRARUCU BOLSA BAU TRANSVERSAL",
+   "tipo": "BOLSAS"
+  },
+  "75325": {
+   "bico": null,
+   "couro": null,
+   "modelo": null,
+   "produto": "Bolsa Baú Transversal Strut em Couro de Pirarucu Tabaco",
+   "tipo": "Bolsa"
+  },
   "75326": {
    "bico": null,
    "couro": null,
    "modelo": null,
    "produto": "Bolsa Baú Transversal Strut em Couro de Pirarucu Caramelo",
    "tipo": "Bolsa"
+  },
+  "75327": {
+   "bico": null,
+   "couro": null,
+   "modelo": null,
+   "produto": "FEMININO BOLSA COLECAO PIRARUCU BOLSA BAU TRANSVERSAL",
+   "tipo": "BOLSAS"
+  },
+  "75328": {
+   "bico": null,
+   "couro": null,
+   "modelo": null,
+   "produto": "FEMININO BOLSA COLECAO PIRARUCU BOLSA BAU TRANSVERSAL",
+   "tipo": "BOLSAS"
   },
   "75329": {
    "bico": null,
@@ -65137,6 +65459,13 @@
    "produto": "BOLSA CARTEIRA BRT-002 CANELA",
    "tipo": "BOLSAS"
   },
+  "75506": {
+   "bico": null,
+   "couro": null,
+   "modelo": null,
+   "produto": "BOLSA CARTEIRA BRT-002 CANELA",
+   "tipo": "BOLSAS"
+  },
   "75507": {
    "bico": null,
    "couro": null,
@@ -65207,6 +65536,377 @@
    "produto": "Jaqueta de Couro de Avestruz Masculina Strut Maverick Tabaco",
    "tipo": "Jaqueta de Couro"
   },
+  "75520": {
+   "bico": "Quadrado",
+   "couro": "Pirarucu",
+   "modelo": "ST012",
+   "produto": "Bota Masculina Namib Strut em Couro de Pirarucu Tabaco",
+   "tipo": "Bota"
+  },
+  "75521": {
+   "bico": "Quadrado",
+   "couro": "Pirarucu",
+   "modelo": "ST012",
+   "produto": "Bota Masculina Namib Strut em Couro de Pirarucu Tabaco",
+   "tipo": "Bota"
+  },
+  "75522": {
+   "bico": "Quadrado",
+   "couro": "Pirarucu",
+   "modelo": "ST012",
+   "produto": "Bota Masculina Namib Strut em Couro de Pirarucu Tabaco",
+   "tipo": "Bota"
+  },
+  "75523": {
+   "bico": "Quadrado",
+   "couro": "Pirarucu",
+   "modelo": "ST012",
+   "produto": "Bota Masculina Namib Strut em Couro de Pirarucu Tabaco",
+   "tipo": "Bota"
+  },
+  "75524": {
+   "bico": "Quadrado",
+   "couro": "Pirarucu",
+   "modelo": "ST012",
+   "produto": "Bota Masculina Namib Strut em Couro de Pirarucu Tabaco",
+   "tipo": "Bota"
+  },
+  "75525": {
+   "bico": "Quadrado",
+   "couro": "Pirarucu",
+   "modelo": "ST012",
+   "produto": "Bota Masculina Namib Strut em Couro de Pirarucu Tabaco",
+   "tipo": "Bota"
+  },
+  "75526": {
+   "bico": "Quadrado",
+   "couro": "Pirarucu",
+   "modelo": "ST012",
+   "produto": "Bota Masculina Namib Strut em Couro de Pirarucu Tabaco",
+   "tipo": "Bota"
+  },
+  "75527": {
+   "bico": "Quadrado",
+   "couro": "Pirarucu",
+   "modelo": "ST012",
+   "produto": "Bota Masculina Namib Strut em Couro de Pirarucu Tabaco",
+   "tipo": "Bota"
+  },
+  "75528": {
+   "bico": "Quadrado",
+   "couro": "Pirarucu",
+   "modelo": "ST012",
+   "produto": "Bota Masculina Namib Strut em Couro de Pirarucu Tabaco",
+   "tipo": "Bota"
+  },
+  "75529": {
+   "bico": "Quadrado",
+   "couro": "Pirarucu",
+   "modelo": "ST012",
+   "produto": "Bota Masculina Namib Strut em Couro de Pirarucu Tabaco",
+   "tipo": "Bota"
+  },
+  "75530": {
+   "bico": "Quadrado",
+   "couro": "Pirarucu",
+   "modelo": "ST012",
+   "produto": "Bota Masculina Namib Strut em Couro de Pirarucu Tabaco",
+   "tipo": "Bota"
+  },
+  "75531": {
+   "bico": "Quadrado",
+   "couro": "Pirarucu",
+   "modelo": "ST012",
+   "produto": "Bota Masculina Namib Strut em Couro de Pirarucu Tabaco",
+   "tipo": "Bota"
+  },
+  "75532": {
+   "bico": "Quadrado",
+   "couro": "Pirarucu",
+   "modelo": "ST012",
+   "produto": "Bota Masculina Namib Strut em Couro de Pirarucu Tabaco",
+   "tipo": "Bota"
+  },
+  "75533": {
+   "bico": "Quadrado",
+   "couro": "Pirarucu",
+   "modelo": "ST012",
+   "produto": "Bota Masculina Namib Strut em Couro de Pirarucu Tabaco",
+   "tipo": "Bota"
+  },
+  "75534": {
+   "bico": "Quadrado",
+   "couro": "Pirarucu",
+   "modelo": "ST012",
+   "produto": "Bota Masculina Namib Strut em Couro de Pirarucu Caramelo",
+   "tipo": "Bota"
+  },
+  "75535": {
+   "bico": "Quadrado",
+   "couro": "Pirarucu",
+   "modelo": "ST012",
+   "produto": "Bota Masculina Namib Strut em Couro de Pirarucu Caramelo",
+   "tipo": "Bota"
+  },
+  "75536": {
+   "bico": "Quadrado",
+   "couro": "Pirarucu",
+   "modelo": "ST012",
+   "produto": "Bota Masculina Namib Strut em Couro de Pirarucu Caramelo",
+   "tipo": "Bota"
+  },
+  "75537": {
+   "bico": "Quadrado",
+   "couro": "Pirarucu",
+   "modelo": "ST012",
+   "produto": "Bota Masculina Namib Strut em Couro de Pirarucu Caramelo",
+   "tipo": "Bota"
+  },
+  "75538": {
+   "bico": "Quadrado",
+   "couro": "Pirarucu",
+   "modelo": "ST012",
+   "produto": "Bota Masculina Namib Strut em Couro de Pirarucu Caramelo",
+   "tipo": "Bota"
+  },
+  "75539": {
+   "bico": "Quadrado",
+   "couro": "Pirarucu",
+   "modelo": "ST012",
+   "produto": "Bota Masculina Namib Strut em Couro de Pirarucu Caramelo",
+   "tipo": "Bota"
+  },
+  "75540": {
+   "bico": "Quadrado",
+   "couro": "Pirarucu",
+   "modelo": "ST012",
+   "produto": "Bota Masculina Namib Strut em Couro de Pirarucu Caramelo",
+   "tipo": "Bota"
+  },
+  "75541": {
+   "bico": "Quadrado",
+   "couro": "Pirarucu",
+   "modelo": "ST012",
+   "produto": "Bota Masculina Namib Strut em Couro de Pirarucu Caramelo",
+   "tipo": "Bota"
+  },
+  "75542": {
+   "bico": "Quadrado",
+   "couro": "Pirarucu",
+   "modelo": "ST012",
+   "produto": "Bota Masculina Namib Strut em Couro de Pirarucu Caramelo",
+   "tipo": "Bota"
+  },
+  "75543": {
+   "bico": "Quadrado",
+   "couro": "Pirarucu",
+   "modelo": "ST012",
+   "produto": "Bota Masculina Namib Strut em Couro de Pirarucu Caramelo",
+   "tipo": "Bota"
+  },
+  "75544": {
+   "bico": "Quadrado",
+   "couro": "Pirarucu",
+   "modelo": "ST012",
+   "produto": "Bota Masculina Namib Strut em Couro de Pirarucu Caramelo",
+   "tipo": "Bota"
+  },
+  "75545": {
+   "bico": "Quadrado",
+   "couro": "Pirarucu",
+   "modelo": "ST012",
+   "produto": "Bota Masculina Namib Strut em Couro de Pirarucu Caramelo",
+   "tipo": "Bota"
+  },
+  "75546": {
+   "bico": "Quadrado",
+   "couro": "Pirarucu",
+   "modelo": "ST012",
+   "produto": "Bota Masculina Namib Strut em Couro de Pirarucu Caramelo",
+   "tipo": "Bota"
+  },
+  "75547": {
+   "bico": "Quadrado",
+   "couro": "Pirarucu",
+   "modelo": "ST012",
+   "produto": "Bota Masculina Namib Strut em Couro de Pirarucu Caramelo",
+   "tipo": "Bota"
+  },
+  "75548": {
+   "bico": null,
+   "couro": null,
+   "modelo": "ST012",
+   "produto": "MASC BOTA ST012 NAMIB BQ PIRARUCU",
+   "tipo": "BOTA"
+  },
+  "75549": {
+   "bico": null,
+   "couro": null,
+   "modelo": "ST012",
+   "produto": "MASC BOTA ST012 NAMIB BQ PIRARUCU",
+   "tipo": "BOTA"
+  },
+  "75550": {
+   "bico": null,
+   "couro": null,
+   "modelo": "ST012",
+   "produto": "MASC BOTA ST012 NAMIB BQ PIRARUCU",
+   "tipo": "BOTA"
+  },
+  "75551": {
+   "bico": null,
+   "couro": null,
+   "modelo": "ST012",
+   "produto": "MASC BOTA ST012 NAMIB BQ PIRARUCU",
+   "tipo": "BOTA"
+  },
+  "75552": {
+   "bico": null,
+   "couro": null,
+   "modelo": "ST012",
+   "produto": "MASC BOTA ST012 NAMIB BQ PIRARUCU",
+   "tipo": "BOTA"
+  },
+  "75553": {
+   "bico": null,
+   "couro": null,
+   "modelo": "ST012",
+   "produto": "MASC BOTA ST012 NAMIB BQ PIRARUCU",
+   "tipo": "BOTA"
+  },
+  "75554": {
+   "bico": null,
+   "couro": null,
+   "modelo": "ST012",
+   "produto": "MASC BOTA ST012 NAMIB BQ PIRARUCU",
+   "tipo": "BOTA"
+  },
+  "75555": {
+   "bico": null,
+   "couro": null,
+   "modelo": "ST012",
+   "produto": "MASC BOTA ST012 NAMIB BQ PIRARUCU",
+   "tipo": "BOTA"
+  },
+  "75556": {
+   "bico": null,
+   "couro": null,
+   "modelo": "ST012",
+   "produto": "MASC BOTA ST012 NAMIB BQ PIRARUCU",
+   "tipo": "BOTA"
+  },
+  "75557": {
+   "bico": null,
+   "couro": null,
+   "modelo": "ST012",
+   "produto": "MASC BOTA ST012 NAMIB BQ PIRARUCU",
+   "tipo": "BOTA"
+  },
+  "75558": {
+   "bico": null,
+   "couro": null,
+   "modelo": "ST012",
+   "produto": "MASC BOTA ST012 NAMIB BQ PIRARUCU",
+   "tipo": "BOTA"
+  },
+  "75559": {
+   "bico": null,
+   "couro": null,
+   "modelo": "ST012",
+   "produto": "MASC BOTA ST012 NAMIB BQ PIRARUCU",
+   "tipo": "BOTA"
+  },
+  "75560": {
+   "bico": null,
+   "couro": null,
+   "modelo": "ST012",
+   "produto": "MASC BOTA ST012 NAMIB BQ PIRARUCU",
+   "tipo": "BOTA"
+  },
+  "75561": {
+   "bico": null,
+   "couro": null,
+   "modelo": "ST012",
+   "produto": "MASC BOTA ST012 NAMIB BQ PIRARUCU",
+   "tipo": "BOTA"
+  },
+  "75562": {
+   "bico": "Fino",
+   "couro": "Avestruz Liso",
+   "modelo": "ST1018",
+   "produto": "Bota Feminina Damara Strut em Couro de Avestruz Liso Preta Bico Fino",
+   "tipo": "Bota"
+  },
+  "75563": {
+   "bico": "Fino",
+   "couro": "Avestruz Liso",
+   "modelo": "ST1018",
+   "produto": "Bota Feminina Damara Strut em Couro de Avestruz Liso Preta Bico Fino",
+   "tipo": "Bota"
+  },
+  "75564": {
+   "bico": "Fino",
+   "couro": "Avestruz Liso",
+   "modelo": "ST1018",
+   "produto": "Bota Feminina Damara Strut em Couro de Avestruz Liso Preta Bico Fino",
+   "tipo": "Bota"
+  },
+  "75565": {
+   "bico": "Fino",
+   "couro": "Avestruz Liso",
+   "modelo": "ST1018",
+   "produto": "Bota Feminina Damara Strut em Couro de Avestruz Liso Preta Bico Fino",
+   "tipo": "Bota"
+  },
+  "75566": {
+   "bico": "Fino",
+   "couro": "Avestruz Liso",
+   "modelo": "ST1018",
+   "produto": "Bota Feminina Damara Strut em Couro de Avestruz Liso Preta Bico Fino",
+   "tipo": "Bota"
+  },
+  "75567": {
+   "bico": "Fino",
+   "couro": "Avestruz Liso",
+   "modelo": "ST1018",
+   "produto": "Bota Feminina Damara Strut em Couro de Avestruz Liso Preta Bico Fino",
+   "tipo": "Bota"
+  },
+  "75568": {
+   "bico": "Fino",
+   "couro": "Avestruz Liso",
+   "modelo": "ST1018",
+   "produto": "Bota Feminina Damara Strut em Couro de Avestruz Liso Preta Bico Fino",
+   "tipo": "Bota"
+  },
+  "75569": {
+   "bico": "Fino",
+   "couro": "Avestruz Liso",
+   "modelo": "ST1018",
+   "produto": "Bota Feminina Damara Strut em Couro de Avestruz Liso Preta Bico Fino",
+   "tipo": "Bota"
+  },
+  "75570": {
+   "bico": "Fino",
+   "couro": "Avestruz Liso",
+   "modelo": "ST1018",
+   "produto": "Bota Feminina Damara Strut em Couro de Avestruz Liso Preta Bico Fino",
+   "tipo": "Bota"
+  },
+  "75573": {
+   "bico": "Quadrado",
+   "couro": "Pirarucu",
+   "modelo": "ST029",
+   "produto": "Bota Masculina Canyon Strut em Couro de Pirarucu Verde Militar",
+   "tipo": "Bota"
+  },
+  "75574": {
+   "bico": "Quadrado",
+   "couro": "Pirarucu",
+   "modelo": "ST029",
+   "produto": "Bota Masculina Canyon Strut em Couro de Pirarucu Verde Militar",
+   "tipo": "Bota"
+  },
   "75585": {
    "bico": null,
    "couro": null,
@@ -65220,6 +65920,76 @@
    "modelo": null,
    "produto": "UNISSEX MALA FR-001 VIAGEM BOVINO",
    "tipo": "MALA"
+  },
+  "75590": {
+   "bico": null,
+   "couro": null,
+   "modelo": null,
+   "produto": "MEIA SPORT POLIAMIDA",
+   "tipo": "MEIA"
+  },
+  "75591": {
+   "bico": null,
+   "couro": null,
+   "modelo": null,
+   "produto": "MEIA SPORT POLIAMIDA",
+   "tipo": "MEIA"
+  },
+  "75592": {
+   "bico": null,
+   "couro": null,
+   "modelo": null,
+   "produto": "MEIA SPORT ALGODAO",
+   "tipo": "MEIA"
+  },
+  "75593": {
+   "bico": null,
+   "couro": null,
+   "modelo": null,
+   "produto": "MEIA SPORT ALGODAO",
+   "tipo": "MEIA"
+  },
+  "75594": {
+   "bico": null,
+   "couro": null,
+   "modelo": null,
+   "produto": "MEIA SPORT ALGODAO",
+   "tipo": "MEIA"
+  },
+  "75595": {
+   "bico": null,
+   "couro": null,
+   "modelo": null,
+   "produto": "MEIA SPORT ALGODAO",
+   "tipo": "MEIA"
+  },
+  "75596": {
+   "bico": null,
+   "couro": null,
+   "modelo": null,
+   "produto": "MEIA FITNESS ALGODAO ATOALHADO",
+   "tipo": "MEIA"
+  },
+  "75597": {
+   "bico": null,
+   "couro": null,
+   "modelo": null,
+   "produto": "MEIA FITNESS ALGODAO ATOALHADO",
+   "tipo": "MEIA"
+  },
+  "75598": {
+   "bico": null,
+   "couro": null,
+   "modelo": null,
+   "produto": "MEIA FITNESS ALGODAO ATOALHADO",
+   "tipo": "MEIA"
+  },
+  "75599": {
+   "bico": null,
+   "couro": null,
+   "modelo": null,
+   "produto": "MEIA FITNESS ALGODAO ATOALHADO",
+   "tipo": "MEIA"
   },
   "Bolsa Feminina em Couro de Avestruz Azul": {
    "bico": null,
